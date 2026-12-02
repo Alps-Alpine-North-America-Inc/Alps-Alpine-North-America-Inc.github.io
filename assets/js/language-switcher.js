@@ -134,6 +134,7 @@
     "Brief Description": "概要",
     "Message": "メッセージ",
     "Your name": "お名前",
+    "your.email@example.com": "メールアドレスを入力",
     "Short summary of your request": "お問い合わせ内容の概要",
     "Tell us how we can help.": "お問い合わせ内容をご記入ください。",
     "Send Inquiry": "お問い合わせを送信",
@@ -236,7 +237,7 @@
     "If you need technical support, additional information, or something is not working as expected, please head to the": "技術サポートや追加情報が必要な場合、または期待どおりに動作しない場合は、",
     "contact page": "お問い合わせページ",
     "and submit a support request.": "からサポートリクエストを送信してください。",
-    "If bugs or issues are found in open-source repository resources, please submit an issue on the corresponding": "オープンソースリポジトリのリソースで不具合や問題が見つかった場合は、該当する",
+    "If bugs or issues are found in open-source repository resources, please submit an issue on the corresponding": "オープンソースリポジトリのリソースで不具合や問題が見つかった場合は、次のリンクから該当するリポジトリにIssueを投稿してください：",
     "GitHub repository": "GitHubリポジトリ",
     ".": "。",
     "Available": "利用可能",
@@ -297,6 +298,301 @@
     "This guide walks through connecting the ThumbPointer HMI Board, confirming I2C communication, and running a first input example. Use it as a starting point for evaluating directional and button input in a Qwiic-based prototype.": "このガイドでは、ThumbPointer HMIボードの接続、I2C通信の確認、最初の入力サンプルの実行について説明します。Qwiicベースの試作機で方向入力とボタン入力を評価する際にご利用ください。",
     "This guide walks through preparing the Alps Alpine Valley Development Kit for development, including hardware connection, software setup, and first-use validation. Use it as the foundation for evaluating and integrating supported Alps Alpine development products.": "このガイドでは、ハードウェア接続、ソフトウェア設定、初回動作確認を含む、Alps Alpine Valley 開発キットの開発準備について説明します。対応するアルプスアルパイン開発製品の評価と統合の基盤としてご利用ください。"
   };
+
+  Object.assign(japanese, {
+    "← Back to Products": "← 製品一覧に戻る",
+    "← Back to Alps Alpine Valley Development Kit": "← Alps Alpine Valley 開発キットに戻る",
+    "3D Model": "3Dモデル",
+    "Loading interactive 3D model…": "インタラクティブな3Dモデルを読み込み中…",
+    "Features & Specifications": "特長と仕様",
+    "Key Features": "主な特長",
+    "Specifications": "仕様",
+    "Setup Page": "セットアップページ",
+    "Alps Alpine Component Page": "Alps Alpine コンポーネントページ",
+    "Alps Alpine RDC9010007 Component Page": "Alps Alpine RDC9010007 コンポーネントページ",
+    "Alps Alpine RD6R1A0008 Component Page": "Alps Alpine RD6R1A0008 コンポーネントページ",
+    "Example Code & Libraries": "サンプルコードとライブラリ",
+    "Hookup & Setup Guide": "接続・セットアップガイド",
+    "Download PC Application": "PCアプリケーションをダウンロード",
+    "This module is intended to fit into a Qwiic-style development flow with simplified wiring and fast prototyping around the module electronics.": "このモジュールは、配線を簡素化し、モジュールを使った迅速な試作ができるQwiicスタイルの開発フローに対応しています。",
+    "Hookup and Setup Guide page intended to provide product-specific getting-started instructions, connection details, example workflows, and links to supporting resources.": "製品ごとの導入手順、接続方法、使用例、関連リソースへのリンクを掲載した接続・セットアップガイドです。",
+    "Repository with example code & libraries to aid in quick development with the Alps Alpine Sensor/HMI board series.": "Alps Alpine センサー/HMIボードシリーズを使った開発に役立つサンプルコードとライブラリのリポジトリです。",
+    "The Alps Alpine Valley Development Kit is included in both bundle options, giving you a common platform for connecting, evaluating, and expanding your sensor or HMI prototype.": "Alps Alpine Valley 開発キットは両方のバンドルに含まれ、センサーやHMIの試作機を接続、評価、拡張するための共通プラットフォームになります。",
+    "Includes magnetic and force sensor boards, Cirque Yeti 2, accessories, and the Alps Alpine Valley Development Kit.": "磁気・荷重センサーボード、Cirque Yeti 2、アクセサリー、Alps Alpine Valley 開発キットが含まれます。",
+    "Includes two resistive position variants, ThumbPointer, Haptic Reactor, accessories, and the Alps Alpine Valley Development Kit.": "抵抗式ポジションセンサー2種類、ThumbPointer、ハプティックリアクター、アクセサリー、Alps Alpine Valley 開発キットが含まれます。",
+    "The Alps Alpine Valley Development Kit is a modular evaluation and prototyping platform designed to simplify the testing of Alps Alpine sensor and human-machine interface technologies. By combining a flexible I/O development board with public tools and open-source resources, Valley enables engineers to quickly connect compatible devices, configure operating parameters, and visualize live sensor data through an intuitive graphical interface.": "Alps Alpine Valley 開発キットは、Alps Alpine のセンサーおよびHMI技術の評価を容易にするモジュール式の評価・試作プラットフォームです。柔軟なI/O開発ボード、公開ツール、オープンソースのリソースを組み合わせ、対応機器の接続、動作設定、センサーデータのリアルタイム表示を行えます。",
+    "Valley supports a wide range of technologies, including position, magnetic, force, joystick, capacitive-touch, proximity, and haptic solutions. Multiple Qwiic I²C connections make it easy to connect and chain compatible sensor boards, while additional I²C and GPIO connections provide flexibility for evaluating different hardware configurations. The board also includes configurable buttons and LEDs, dual haptic drivers, and USB and Wireless Communication (Coming Soon) capabilities.": "Valleyは位置、磁気、荷重、ジョイスティック、静電容量式タッチ、近接、ハプティクスなど幅広い技術に対応します。複数のQwiic I²C接続で対応センサーボードを接続・連結でき、追加のI²CとGPIO接続によって構成の自由度が広がります。設定可能なボタンとLED、2系統のハプティックドライバー、USBおよび無線通信（近日対応予定）も備えています。",
+    "Modular evaluation platform for Alps Alpine sensor and HMI technologies": "Alps Alpine のセンサー・HMI技術向けモジュール式評価プラットフォーム",
+    "Live data visualization and device configuration using the PEAK PC application": "PEAK PCアプリによるデータのリアルタイム表示と機器設定",
+    "Two chainable Qwiic I²C host connections": "連結可能なQwiic I²Cホスト接続を2系統搭載",
+    "I²C and GPIO connectivity": "I²CおよびGPIO接続に対応",
+    "Two configurable buttons and two configurable LEDs": "設定可能なボタン2個とLED2個",
+    "Dual haptic drivers for tactile-feedback development": "触覚フィードバック開発向けの2系統のハプティックドライバー",
+    "USB and Wireless Communication (Coming Soon) host communication": "USBおよび無線通信（近日対応予定）によるホスト接続",
+    "Support for evaluating multiple sensors within a single system": "単一システムで複数センサーを評価可能",
+    "Product Type": "製品タイプ",
+    "Modular sensor and HMI evaluation platform": "モジュール式センサー・HMI評価プラットフォーム",
+    "Sensor Connectivity": "センサー接続",
+    "2 Qwiic I2C ports, 1 Cirque Module port, and 7+ configurable GPIO connections": "Qwiic I2Cポート2系統、Cirqueモジュールポート1系統、設定可能なGPIO接続7系統以上",
+    "Host Connectivity": "ホスト接続",
+    "USB and Wireless Communication (Coming Soon)": "USBおよび無線通信（近日対応予定）",
+    "Onboard Controls": "ボード上の操作部",
+    "2 configurable buttons and 2 configurable LEDs": "設定可能なボタン2個とLED2個",
+    "Haptic Support": "ハプティック対応",
+    "Dual haptic drivers": "2系統のハプティックドライバー",
+    "Software Support": "ソフトウェア対応",
+    "Companion PC Developer application for Windows": "Windows向け開発用PCアプリケーション",
+    "Peak Development Suite - PC Application": "Peak Development Suite - PCアプリケーション",
+    "The Peak Development Suite - PC Application is the desktop companion for the Alps Alpine Valley - Development Kit. It is intended to simplify development kit setup, device communication, live data visualization, and future configuration workflows through a single PC-based interface.": "Peak Development Suite PCアプリケーションは、Alps Alpine Valley 開発キット用のデスクトップアプリです。キットのセットアップ、機器との通信、データのリアルタイム表示、今後の設定作業を一つのPC画面から行えるようにします。",
+    "Shared development platform for connecting, configuring, and evaluating the included modules.": "同梱モジュールの接続、設定、評価に使用する共通の開発プラットフォームです。",
+    "Magnetic pole-detection board built around the HGDEDM013A component.": "HGDEDM013Aを搭載した磁極検出ボードです。",
+    "Force-sensing board built around the HSFPAR304A component for load-detection evaluation.": "HSFPAR304Aを搭載し、荷重検出を評価するボードです。",
+    "Capacitive-touch module with a slider, four buttons, and an X/Y touch trackpad.": "スライダー、4つのボタン、X/Yタッチトラックパッドを備えた静電容量式タッチモジュールです。",
+    "Angular position-sensing board populated with the RDC9010007 component.": "RDC9010007を搭載した角度位置検出ボードです。",
+    "Angular position-sensing board populated with the RD6R1A0008 component.": "RD6R1A0008を搭載した角度位置検出ボードです。",
+    "Two-axis ThumbPointer control with integrated push switch and I2C interface.": "プッシュスイッチとI2Cインターフェースを内蔵した2軸ThumbPointerコントロールです。",
+    "Heavy type AFR-series haptic reactor for high-force tactile feedback evaluation.": "強い触覚フィードバックを評価するためのAFRシリーズ重荷重型ハプティックリアクターです。",
+    "Qwiic cables, power supply, and other accessories needed to connect and evaluate the bundle.": "バンドルの接続と評価に必要なQwiicケーブル、電源、その他のアクセサリーです。",
+    "Accessories": "アクセサリー",
+    "Alps Alpine Haptic Reactor (Heavy type)": "Alps Alpine ハプティックリアクター（重荷重型）",
+    "Resistive Position Sensor Board (RDC9 Variant)": "抵抗式ポジションセンサーボード（RDC9バリエーション）",
+    "Resistive Position Sensor Board (RD6 Variant)": "抵抗式ポジションセンサーボード（RD6バリエーション）"
+  });
+
+  Object.assign(japanese, {
+    "3D": "3D",
+    "Alps Alpine": "Alps Alpine",
+    "Alps Alpine Valley Development Kit": "Alps Alpine Valley 開発キット",
+    "Cirque Yeti 2 (Qwiic)": "Cirque Yeti 2（Qwiic）",
+    "Sensing element": "検出素子",
+    "Board Supply voltage": "ボード電源電圧",
+    "Component Supply voltage": "部品電源電圧",
+    "Sensor size": "センサー寸法",
+    "Temperature range": "動作温度範囲",
+    "Operating life": "動作寿命",
+    "Linearity": "直線性",
+    "Total resistance": "全抵抗値",
+    "Interface": "インターフェース",
+    "The Alps Alpine Dual Switching Magnetic Sensor Board (Qwiic) is a packaged board, featuring the Qwiic-style interface, built around the HGDEDM013A component to allow for quick and rapid prototyping.": "Alps Alpine デュアルスイッチング磁気センサーボード（Qwiic）は、HGDEDM013Aを搭載し、Qwiicスタイルのインターフェースで迅速に試作できるボードです。",
+    "The HGDEDM013A as a switching-output magnetic sensor with dual polarity and dual output behavior, which makes it a strong fit for compact pole-detection and magnetic-state sensing designs.": "HGDEDM013Aは、両極性・2出力のスイッチング型磁気センサーです。小型の磁極検出や磁気状態の検知に適しています。",
+    "Built around the HGDEDM013A switching-output magnetic sensor.": "HGDEDM013Aスイッチング型磁気センサーを搭載。",
+    "Dual polarity / dual output sensing concept for distinguishing magnetic pole conditions.": "両極性・2出力で磁極の状態を識別。",
+    "HGDEDM013A magnetic sensor": "HGDEDM013A磁気センサー",
+    "Dual polarity / dual output": "両極性／2出力",
+    "Operating magnetic field": "動作磁界",
+    "Typ. 1.3 mT": "標準 1.3 mT",
+    "1.6 V to 3.6 V (Typ. 1.8 V)": "1.6～3.6 V（標準 1.8 V）",
+    "Component Supply current": "部品消費電流",
+    "Typ. 3 μA, 5 μA max.": "標準 3 μA、最大 5 μA",
+    "Official overview and outline specifications for the HGDEDM013A magnetic sensor.": "HGDEDM013A磁気センサーの公式概要と主要仕様です。",
+    "Schematic documentation of for the Alps Alpine Dual Switching Magnetic Sensor Board (Qwiic).": "Alps Alpine デュアルスイッチング磁気センサーボード（Qwiic）の回路図です。",
+    "The Alps Alpine Force Sensor Board (Qwiic) is a packaged board, featuring the Qwiic-style interface, built around the HSFPAR304A component to allow for quick and rapid prototyping.": "Alps Alpine 荷重センサーボード（Qwiic）は、HSFPAR304Aを搭載し、Qwiicスタイルのインターフェースで迅速に試作できるボードです。",
+    "The HSFPAR304A is a SMD-unit type analog load-detection force sensor with a 0 to 20 N force range, 1.5 to 6 V supply range, and a 200 N max load rating.": "HSFPAR304Aは表面実装型のアナログ荷重検出センサーで、荷重範囲は0～20 N、電源電圧は1.5～6 V、最大荷重定格は200 Nです。",
+    "Built around the HSFPAR304A force sensor.": "HSFPAR304A荷重センサーを搭載。",
+    "SMD-unit type force sensor with a 4.20 × 3.60 × 2.69 mm package.": "4.20 × 3.60 × 2.69 mmの表面実装型荷重センサー。",
+    "On-board differential instrumentation amplifier for amplifying the force sensor output.": "荷重センサーの出力を増幅する差動計装アンプを搭載。",
+    "0 to 13 N force range with 2.3 mV/V/N sensitivity (Component Max Force Range 0-20N).": "0～13 Nの荷重範囲、2.3 mV/V/Nの感度（部品自体の最大荷重範囲は0～20 N）。",
+    "200 N max load rating for higher overload tolerance.": "最大荷重定格200 Nで過負荷に対応。",
+    "High durability rated for 1,000,000 cycles.": "100万回の動作寿命を持つ高耐久設計。",
+    "HSFPAR304A force sensor": "HSFPAR304A荷重センサー",
+    "Load detection": "荷重検出",
+    "Force range": "荷重範囲",
+    "Component Force range": "部品の荷重範囲",
+    "Max load rating": "最大荷重定格",
+    "Sensitivity": "感度",
+    "6% FS": "6% FS",
+    "Operating temperature range": "動作温度範囲",
+    "Official overview and outline specifications for the HSFPAR304A force sensor.": "HSFPAR304A荷重センサーの公式概要と主要仕様です。",
+    "Schematic documentation of for the Alps Alpine Force Sensor Board (Qwiic).": "Alps Alpine 荷重センサーボード（Qwiic）の回路図です。"
+  });
+
+  Object.assign(japanese, {
+    "The Alps Alpine Resistive Position Sensor Board (Qwiic) is a packaged board, featuring the Qwiic-style interface, built around either the RDC9010007 or RD6R1A0008 component to allow for quick and rapid prototyping.": "Alps Alpine 抵抗式ポジションセンサーボード（Qwiic）は、RDC9010007またはRD6R1A0008を搭載し、Qwiicスタイルのインターフェースで迅速に試作できるボードです。",
+    "The RDC9010007 (populated on Variant RDC9) supports compact long-life rotary sensing, while the RD6R1A0008 (populated on Variant RD6) supports a connector-type rotary sensor option with a wider effective electrical range.": "RDC9バリエーションに搭載されるRDC9010007は小型で長寿命の回転位置検出に対応し、RD6バリエーションに搭載されるRD6R1A0008は有効電気角度が広いコネクタータイプの回転センサーです。",
+    "-*Only one resistive position sensor variant is populated on a board at a time.": "※ 1枚のボードに実装される抵抗式ポジションセンサーは、いずれか1種類のみです。",
+    "RDC9010007 (RDC9) Variant": "RDC9010007（RDC9）バリエーション",
+    "RD6R1A0008 (RD6) Variant": "RD6R1A0008（RD6）バリエーション",
+    "Compact rotary sensor option for long-life angular sensing on the U2 footprint.": "U2フットプリントに搭載する、長寿命の角度検出向け小型回転センサーです。",
+    "Uses the Alps Alpine RDC9010007 compact rotary position sensor.": "Alps Alpine RDC9010007小型回転位置センサーを使用。",
+    "10kΩ total resistance with a 260° effective electrical range.": "全抵抗値10 kΩ、有効電気角度260°。",
+    "±3% linearity across a 244° linearity guarantee range.": "直線性保証角度244°において直線性±3%。",
+    "Long-life design rated for 10,000,000 cycles.": "1,000万回の動作寿命を持つ長寿命設計。",
+    "Automotive-oriented RDC90 sensor family for positioning applications.": "位置検出用途向けの車載用RDC90センサーシリーズ。",
+    "Connector-type rotary sensor option for the U3 footprint with a wider effective electrical range.": "U3フットプリントに搭載する、有効電気角度の広いコネクタータイプの回転センサーです。",
+    "Uses the Alps Alpine RD6R1A0008 Rotary Type RD6R1A Series sensor.": "Alps Alpine RD6R1A0008回転型RD6R1Aシリーズセンサーを使用。",
+    "Connector-type mounting style with φ3.53 hollow shaft variation.": "φ3.53の中空軸タイプを備えたコネクター式実装。",
+    "3.8kΩ total resistance with a 320° effective electrical range.": "全抵抗値3.8 kΩ、有効電気角度320°。",
+    "±2% linearity across a 310° linearity guarantee range.": "直線性保証角度310°において直線性±2%。",
+    "Automotive standard product with 500,000-cycle operating life.": "50万回の動作寿命を持つ車載標準品。",
+    "Component position": "部品の実装位置",
+    "Effective electrical range": "有効電気角度",
+    "Linearity guarantee range": "直線性保証角度",
+    "Board supply voltage": "ボード電源電圧",
+    "Rated voltage": "定格電圧",
+    "Mounting method": "実装方法",
+    "Connector type": "コネクタータイプ",
+    "Hollow shaft variation": "中空軸タイプ",
+    "Rotational torque": "回転トルク",
+    "Dimensions": "寸法",
+    "Official overview and outline specifications for the RDC9010007 resistive position sensor.": "RDC9010007抵抗式ポジションセンサーの公式概要と主要仕様です。",
+    "Official overview and outline specifications for the RD6R1A0008 resistive position sensor.": "RD6R1A0008抵抗式ポジションセンサーの公式概要と主要仕様です。",
+    "Schematic documentation of for the Alps Alpine Resistive Position Sensor Board (Qwiic).": "Alps Alpine 抵抗式ポジションセンサーボード（Qwiic）の回路図です。",
+    "Purchase XY00057A01 (RDC9) Variant (Available Soon)": "XY00057A01（RDC9）バリエーションを購入（近日発売）",
+    "Purchase XY00056A01 (RD6) Variant (Available Soon)": "XY00056A01（RD6）バリエーションを購入（近日発売）",
+    "The Alps Alpine ThumbPointer™ HMI Board (Qwiic) is a packaged board, featuring the Qwiic-style interface, built around the RKJXV122400R component to allow for quick and rapid prototyping.": "Alps Alpine ThumbPointer™ HMIボード（Qwiic）は、RKJXV122400Rを搭載し、Qwiicスタイルのインターフェースで迅速に試作できるボードです。",
+    "The RKJXV122400R is a single-shaft thumb controller with analog directional response and a center push action, making it well suited for menu control, navigation input, and compact user interfaces.": "RKJXV122400Rは、アナログ方向入力と中央プッシュ操作を備えた単軸サムコントローラーです。メニュー操作、ナビゲーション入力、小型ユーザーインターフェースに適しています。",
+    "Built around the RKJXV122400R ThumbPointer™ stick controller.": "RKJXV122400R ThumbPointer™スティックコントローラーを搭載。",
+    "Single-shaft directional input with lever return mechanism.": "レバー復帰機構を備えた単軸の方向入力。",
+    "Center push switch integrated into the control element.": "操作部に中央プッシュスイッチを内蔵。",
+    "Component has 10kΩ total resistance with up to 23° operating angle in each direction.": "部品の全抵抗値は10 kΩで、各方向の操作角度は最大23°。",
+    "High durability with 2,000,000 directional cycles and 500,000 center-push cycles.": "方向操作200万回、中央プッシュ50万回の高耐久設計。",
+    "Core component": "主要部品",
+    "Component Maximum operating voltage": "部品の最大動作電圧",
+    "Operating angle": "操作角度",
+    "23° max. in each direction": "各方向最大23°",
+    "Center push": "中央プッシュ",
+    "Included, 0.4(+0.5, -0.3) mm travel": "搭載、ストローク0.4（+0.5、-0.3）mm",
+    "Directional operating force": "方向操作力",
+    "Push operating force": "プッシュ操作力",
+    "2,000,000 directional cycles; 500,000 push cycles": "方向操作200万回、プッシュ操作50万回",
+    "Official overview and outline specifications for the RKJXV122400R ThumbPointer™ HMI component.": "RKJXV122400R ThumbPointer™ HMI部品の公式概要と主要仕様です。",
+    "Schematic documentation of for the Alps Alpine ThumbPointer™ HMI Board (Qwiic).": "Alps Alpine ThumbPointer™ HMIボード（Qwiic）の回路図です。"
+  });
+
+  Object.assign(japanese, {
+    "Tilted view of the Alps Alpine Valley - Development Kit": "Alps Alpine Valley 開発キットの斜めからの画像",
+    "Interactive 3D model of the Alps Alpine Valley - Development Kit": "Alps Alpine Valley 開発キットのインタラクティブ3Dモデル",
+    "Side view of the Alps Alpine Valley Development Kit buttons": "Alps Alpine Valley 開発キットのボタン側面図",
+    "Side view of the Alps Alpine Valley Development Kit Qwiic connectors": "Alps Alpine Valley 開発キットのQwiicコネクター側面図",
+    "Front face view of the Dual Switching Magnetic Sensor Board (Qwiic)": "デュアルスイッチング磁気センサーボード（Qwiic）の表面図",
+    "Interactive 3D model of the Dual Switching Magnetic Sensor Board (Qwiic)": "デュアルスイッチング磁気センサーボード（Qwiic）のインタラクティブ3Dモデル",
+    "Back face view of the Dual Switching Magnetic Sensor Board (Qwiic)": "デュアルスイッチング磁気センサーボード（Qwiic）の裏面図",
+    "Front face view of the Force Sensor Board (Qwiic)": "荷重センサーボード（Qwiic）の表面図",
+    "Interactive 3D model of the Force Sensor Board (Qwiic)": "荷重センサーボード（Qwiic）のインタラクティブ3Dモデル",
+    "Back face view of the Force Sensor Board (Qwiic)": "荷重センサーボード（Qwiic）の裏面図",
+    "Front face view of both Resistive Position Sensor Board (Qwiic) variants (RDC9 & RD6)": "抵抗式ポジションセンサーボード（Qwiic）のRDC9・RD6両バリエーションの表面図",
+    "Interactive 3D model of the Resistive Position Sensor Board (Qwiic) - (both variant components populated)": "抵抗式ポジションセンサーボード（Qwiic）のインタラクティブ3Dモデル（両バリエーションの部品を表示）",
+    "Front face view of the Resistive Position Sensor Board (Qwiic) - Variant RDC9": "抵抗式ポジションセンサーボード（Qwiic）RDC9バリエーションの表面図",
+    "Front face view of the Resistive Position Sensor Board (Qwiic) - Variant RD6": "抵抗式ポジションセンサーボード（Qwiic）RD6バリエーションの表面図",
+    "Back face view of the Resistive Position Sensor Board (Qwiic) (both variant RDC9 & RD6 components populated)": "抵抗式ポジションセンサーボード（Qwiic）の裏面図（RDC9・RD6両バリエーションの部品を表示）",
+    "Front face view of the ThumbPointer™ HMI Board (Qwiic)": "ThumbPointer™ HMIボード（Qwiic）の表面図",
+    "Interactive 3D model of the ThumbPointer HMI Board (Qwiic)": "ThumbPointer HMIボード（Qwiic）のインタラクティブ3Dモデル",
+    "Back face view of the ThumbPointer™ HMI Board (Qwiic)": "ThumbPointer™ HMIボード（Qwiic）の裏面図",
+    "Alps Alpine HMI Development Kit overview": "Alps Alpine HMI開発キットの概要",
+    "Alps Alpine Sensor Development Kit overview": "Alps Alpine センサー開発キットの概要",
+    "Alps Alpine Valley Development Kit included in the HMI Development Kit": "HMI開発キットに含まれるAlps Alpine Valley 開発キット",
+    "RDC9 Resistive Position Sensor Board included in the HMI Development Kit": "HMI開発キットに含まれるRDC9抵抗式ポジションセンサーボード",
+    "RD6 Resistive Position Sensor Board included in the HMI Development Kit": "HMI開発キットに含まれるRD6抵抗式ポジションセンサーボード",
+    "ThumbPointer HMI Board included in the HMI Development Kit": "HMI開発キットに含まれるThumbPointer HMIボード",
+    "Alps Alpine Heavy type Haptic Reactor included in the HMI Development Kit": "HMI開発キットに含まれるAlps Alpine 重荷重型ハプティックリアクター",
+    "Alps Alpine Valley Development Kit included in the Sensor Development Kit": "センサー開発キットに含まれるAlps Alpine Valley 開発キット",
+    "Dual Switching Magnetic Sensor Board included in the Sensor Development Kit": "センサー開発キットに含まれるデュアルスイッチング磁気センサーボード",
+    "Force Sensor Board included in the Sensor Development Kit": "センサー開発キットに含まれる荷重センサーボード",
+    "Cirque Yeti 2 module included in the Sensor Development Kit": "センサー開発キットに含まれるCirque Yeti 2モジュール"
+  });
+
+  Object.assign(japanese, {
+    "Choose language": "言語を選択",
+    "Choose product image": "製品画像を選択",
+    "Show previous product image": "前の製品画像を表示",
+    "Show next product image": "次の製品画像を表示",
+    "Available development bundles": "購入可能な開発キットのバンドル",
+    "Available part numbers": "購入可能な品番",
+    "Product sections": "製品ページのセクション",
+    "Qwiic logo": "Qwiicロゴ",
+    "Peak Development Suite - PC Application icon": "Peak Development Suite PCアプリケーションのアイコン",
+    "Alps Alpine Valley - Development Kit image carousel": "Alps Alpine Valley 開発キットの画像カルーセル",
+    "Dual Switching Magnetic Sensor Board (Qwiic) image carousel": "デュアルスイッチング磁気センサーボード（Qwiic）の画像カルーセル",
+    "Force Sensor Board (Qwiic) image carousel": "荷重センサーボード（Qwiic）の画像カルーセル",
+    "HMI Development Kit image carousel": "HMI開発キットの画像カルーセル",
+    "Resistive Position Sensor Board (Qwiic) image carousel": "抵抗式ポジションセンサーボード（Qwiic）の画像カルーセル",
+    "Sensor Development Kit image carousel": "センサー開発キットの画像カルーセル",
+    "ThumbPointer™ HMI Board (Qwiic) image carousel": "ThumbPointer™ HMIボード（Qwiic）の画像カルーセル"
+  });
+
+  Object.assign(japanese, {
+    "1,000,000 cycles": "100万回",
+    "10,000,000 cycles": "1,000万回",
+    "500,000 cycles": "50万回"
+  });
+
+  Object.assign(japanese, {
+    "← Back to Getting Started": "← はじめに戻る",
+    "Page": "ページ",
+    "- 3.3 V power reference for the programming connection.": "- プログラミング接続用の3.3 V電源基準です。",
+    "- Common ground reference.": "- 共通グランド基準です。",
+    "- Serial Wire Debug clock signal.": "- Serial Wire Debugのクロック信号です。",
+    "- Serial Wire Debug data signal.": "- Serial Wire Debugのデータ信号です。",
+    "- Microcontroller reset signal.": "- マイクロコントローラーのリセット信号です。",
+    "When using the Alps Alpine Valley Development Board, continue to the": "Alps Alpine Valley 開発ボードを使用する場合は、",
+    "to get more detailed configuration, setup, and usage information. If using a custom solution, you can continue with this page.": "で設定、セットアップ、使用方法の詳細をご確認ください。カスタムソリューションを使用する場合は、このページを続けてお読みください。",
+    "A magnet with identifiable north and south poles": "N極とS極を識別できる磁石",
+    "For span calibration: a steady, known calibration mass or force": "スパン校正用：安定した既知の校正用おもりまたは荷重",
+    "Example: two-pack educational bar magnets with clearly marked north and south poles. View the Amazon listing.": "例：N極とS極が明確に表示された学習用棒磁石2本セット。Amazonの商品ページをご覧ください。",
+    "Example: a 1 kg calibration weight provides approximately 9.81 N, within the recommended 7-10 N span-calibration range. View the Amazon listing.": "例：1 kgの校正用おもりは約9.81 Nの荷重をかけられ、推奨スパン校正範囲の7～10 Nに収まります。Amazonの商品ページをご覧ください。",
+    "The raw reading can be converted to an approximate angle.": "生の読み取り値は、おおよその角度に換算できます。",
+    "Download the Dual Switching Magnetic Sensor Board schematic.": "デュアルスイッチング磁気センサーボードの回路図をダウンロードします。",
+    "Download the Force Sensor Board schematic.": "荷重センサーボードの回路図をダウンロードします。",
+    "Download the Resistive Position Sensor Board schematic.": "抵抗式ポジションセンサーボードの回路図をダウンロードします。",
+    "Download the ThumbPointer HMI Board schematic.": "ThumbPointer HMIボードの回路図をダウンロードします。",
+    "Copy example code": "サンプルコードをコピー",
+    "Guide section navigation": "ガイドのセクションナビゲーション",
+    "Qwiic cable 300 mm product image": "300 mm Qwiicケーブルの製品画像",
+    "Arduino UNO R4 WiFi development board": "Arduino UNO R4 WiFi開発ボード",
+    "Red and blue educational bar magnets with identifiable north and south poles": "N極とS極を識別できる赤と青の学習用棒磁石",
+    "One kilogram calibration weight for Force Sensor span calibration": "荷重センサーのスパン校正用1 kgおもり"
+  });
+
+  Object.assign(japanese, {
+    "Getting Started | Alps Alpine Development Hub": "はじめに | Alps Alpine 開発ハブ",
+    "Getting Started - Dual Switching Magnetic Sensor Board (Qwiic) | Alps Alpine Development Hub": "はじめに - デュアルスイッチング磁気センサーボード（Qwiic） | Alps Alpine 開発ハブ",
+    "Getting Started - Force Sensor Board (Qwiic) | Alps Alpine Development Hub": "はじめに - 荷重センサーボード（Qwiic） | Alps Alpine 開発ハブ",
+    "Getting Started - Resistive Position Sensor Board (Qwiic) | Alps Alpine Development Hub": "はじめに - 抵抗式ポジションセンサーボード（Qwiic） | Alps Alpine 開発ハブ",
+    "Getting Started - ThumbPointer™ HMI Board (Qwiic) | Alps Alpine Development Hub": "はじめに - ThumbPointer™ HMIボード（Qwiic） | Alps Alpine 開発ハブ"
+  });
+
+  Object.assign(japanese, {
+    "Available in Sensor Development Kit": "センサー開発キットで購入可能",
+    "Available in HMI Development Kit": "HMI開発キットで購入可能",
+    "RDC9: Available in HMI Development Kit": "RDC9：HMI開発キットで購入可能",
+    "RD6: Available in HMI Development Kit": "RD6：HMI開発キットで購入可能"
+  });
+
+  Object.assign(japanese, {
+    "Dual Switching Magnetic Sensor Board (Qwiic) overview image": "デュアルスイッチング磁気センサーボード（Qwiic）の概要画像",
+    "Dual Switching Magnetic Sensor Board SWD programming pins": "デュアルスイッチング磁気センサーボードのSWDプログラミングピン",
+    "Dual Switching Magnetic Sensor Board Qwiic connectors": "デュアルスイッチング磁気センサーボードのQwiicコネクター",
+    "Dual Switching Magnetic Sensor Board I2C jumpers": "デュアルスイッチング磁気センサーボードのI2Cジャンパー",
+    "Dual Switching Magnetic Sensor Board I2C address pads": "デュアルスイッチング磁気センサーボードのI2Cアドレスパッド",
+    "Dual Switching Magnetic Sensor Board power LED": "デュアルスイッチング磁気センサーボードの電源LED",
+    "Dual Switching Magnetic Sensor Board dimensions drawing": "デュアルスイッチング磁気センサーボードの寸法図",
+    "Dual Switching Magnetic Sensor Board connected to a custom development platform": "カスタム開発プラットフォームに接続されたデュアルスイッチング磁気センサーボード",
+    "Force Sensor Board (Qwiic) overview image": "荷重センサーボード（Qwiic）の概要画像",
+    "Force Sensor Board component overview": "荷重センサーボードの部品概要",
+    "Force Sensor Board SWD programming pins": "荷重センサーボードのSWDプログラミングピン",
+    "Force Sensor Board Qwiic connectors": "荷重センサーボードのQwiicコネクター",
+    "Force Sensor Board I2C jumpers": "荷重センサーボードのI2Cジャンパー",
+    "Force Sensor Board I2C address pads": "荷重センサーボードのI2Cアドレスパッド",
+    "Force Sensor Board power LED": "荷重センサーボードの電源LED",
+    "Force Sensor Board dimensions drawing": "荷重センサーボードの寸法図",
+    "Force Sensor Board connected to a custom development platform": "カスタム開発プラットフォームに接続された荷重センサーボード",
+    "Resistive Position Sensor Board (Qwiic) overview image": "抵抗式ポジションセンサーボード（Qwiic）の概要画像",
+    "Resistive Position Sensor Board RDC9 SWD programming pins": "抵抗式ポジションセンサーボードRDC9のSWDプログラミングピン",
+    "Resistive Position Sensor Board RDC9 Qwiic connectors": "抵抗式ポジションセンサーボードRDC9のQwiicコネクター",
+    "Resistive Position Sensor Board RDC9 I2C jumpers": "抵抗式ポジションセンサーボードRDC9のI2Cジャンパー",
+    "Resistive Position Sensor Board RDC9 I2C address pads": "抵抗式ポジションセンサーボードRDC9のI2Cアドレスパッド",
+    "Resistive Position Sensor Board RDC9 power LED": "抵抗式ポジションセンサーボードRDC9の電源LED",
+    "Resistive Position Sensor Board dimensions drawing": "抵抗式ポジションセンサーボードの寸法図",
+    "Resistive Position Sensor Boards connected to a custom development platform": "カスタム開発プラットフォームに接続された抵抗式ポジションセンサーボード",
+    "ThumbPointer HMI Board (Qwiic) overview image": "ThumbPointer HMIボード（Qwiic）の概要画像",
+    "ThumbPointer HMI Board SWD programming pins": "ThumbPointer HMIボードのSWDプログラミングピン",
+    "ThumbPointer HMI Board Qwiic connectors": "ThumbPointer HMIボードのQwiicコネクター",
+    "ThumbPointer HMI Board I2C jumpers": "ThumbPointer HMIボードのI2Cジャンパー",
+    "ThumbPointer HMI Board I2C address pads": "ThumbPointer HMIボードのI2Cアドレスパッド",
+    "ThumbPointer HMI Board power LED": "ThumbPointer HMIボードの電源LED",
+    "ThumbPointer HMI Board dimensions drawing": "ThumbPointer HMIボードの寸法図",
+    "ThumbPointer HMI Board connected to a custom development platform": "カスタム開発プラットフォームに接続されたThumbPointer HMIボード"
+  });
 
   const guideSpanish = {
     "/getting_started/dual-magnetic-module/": {
@@ -491,6 +787,7 @@
     "For all other support requests, please fill out the contact form, and a support representative will get back to you shortly.": "Para cualquier otra solicitud de asistencia, complete el formulario de contacto y un representante de soporte se comunicará con usted en breve.",
     "Select support type": "Seleccione el tipo de asistencia",
     "Your name": "Su nombre",
+    "your.email@example.com": "Ingrese su correo electrónico",
     "Short summary of your request": "Resumen breve de su solicitud",
     "Tell us how we can help.": "Cuéntenos cómo podemos ayudarle.",
     "Alps Alpine Valley Development Kit / Bundles": "Kit de desarrollo Alps Alpine Valley / Paquetes",
@@ -880,6 +1177,30 @@
     ,"ThumbPointer HMI Board connected to a custom development platform": "Placa HMI ThumbPointer conectada a una plataforma de desarrollo personalizada"
   });
 
+  Object.assign(spanish, {
+    "Page": "Página",
+    "Guide section navigation": "Navegación por las secciones de la guía",
+    "Qwiic cable 300 mm product image": "Imagen del cable Qwiic de 300 mm",
+    "Qwiic logo": "Logotipo de Qwiic",
+    "Red and blue educational bar magnets with identifiable north and south poles": "Imanes de barra educativos rojos y azules con polos norte y sur identificables",
+    "One kilogram calibration weight for Force Sensor span calibration": "Pesa de un kilogramo para la calibración de escala del sensor de fuerza",
+    "Force Sensor Board component overview": "Descripción general de los componentes de la placa de sensor de fuerza",
+    "ThumbPointer HMI Board (Qwiic) overview image": "Imagen general de la placa HMI ThumbPointer (Qwiic)",
+    "Resistive Position Sensor Board RDC9 SWD programming pins": "Pines de programación SWD de la placa de sensor de posición resistivo RDC9",
+    "Resistive Position Sensor Board RDC9 Qwiic connectors": "Conectores Qwiic de la placa de sensor de posición resistivo RDC9",
+    "Resistive Position Sensor Board RDC9 I2C jumpers": "Puentes I2C de la placa de sensor de posición resistivo RDC9",
+    "Resistive Position Sensor Board RDC9 I2C address pads": "Puentes de selección de dirección I2C de la placa de sensor de posición resistivo RDC9",
+    "Resistive Position Sensor Board RDC9 power LED": "LED de alimentación de la placa de sensor de posición resistivo RDC9",
+    "Resistive Position Sensor Boards connected to a custom development platform": "Placas de sensor de posición resistivo conectadas a una plataforma de desarrollo personalizada"
+  });
+
+  Object.assign(spanish, {
+    "Available in Sensor Development Kit": "Disponible en el kit de desarrollo de sensores",
+    "Available in HMI Development Kit": "Disponible en el kit de desarrollo HMI",
+    "RDC9: Available in HMI Development Kit": "RDC9: disponible en el kit de desarrollo HMI",
+    "RD6: Available in HMI Development Kit": "RD6: disponible en el kit de desarrollo HMI"
+  });
+
   const protectedTags = new Set(["CODE", "PRE", "SCRIPT", "STYLE", "NOSCRIPT", "SVG"]);
 
   function normalize(value) {
@@ -899,7 +1220,9 @@
   function translateNode(node, dictionary) {
     if (protectedTags.has(node.parentElement?.tagName)) return;
     const value = normalize(node.nodeValue);
-    const replacement = dictionary[value];
+    const replacement = dictionary[value] || (value.startsWith("Part Number: ")
+      ? `${dictionary["Part Number:"] || "Part Number:"} ${value.slice("Part Number: ".length)}`
+      : null);
     if (!replacement) return;
 
     const leading = node.nodeValue.match(/^\s*/)?.[0] ?? "";
@@ -911,10 +1234,14 @@
     if (dictionary[value]) return dictionary[value];
 
     const imageMatch = value.match(/^Show image (\d+) of (\d+)$/);
-    if (imageMatch) return `Mostrar imagen ${imageMatch[1]} de ${imageMatch[2]}`;
+    if (imageMatch) return dictionary === japanese
+      ? `画像 ${imageMatch[1]} / ${imageMatch[2]} を表示`
+      : `Mostrar imagen ${imageMatch[1]} de ${imageMatch[2]}`;
 
     const modelMatch = value.match(/^Show 3D model view (\d+) of (\d+)$/);
-    if (modelMatch) return `Mostrar vista de modelo 3D ${modelMatch[1]} de ${modelMatch[2]}`;
+    if (modelMatch) return dictionary === japanese
+      ? `3Dモデル表示 ${modelMatch[1]} / ${modelMatch[2]} を表示`
+      : `Mostrar vista de modelo 3D ${modelMatch[1]} de ${modelMatch[2]}`;
 
     return value;
   }
@@ -946,7 +1273,13 @@
 
     document.documentElement.lang = language;
     document.body.dataset.language = language;
-    if (translation.dictionary[document.title]) document.title = translation.dictionary[document.title];
+    const titleSuffix = " | Alps Alpine Development Hub";
+    if (translation.dictionary[document.title]) {
+      document.title = translation.dictionary[document.title];
+    } else if (document.title.endsWith(titleSuffix)) {
+      const title = document.title.slice(0, -titleSuffix.length);
+      document.title = `${translation.dictionary[title] || title} | ${language === "ja" ? "Alps Alpine 開発ハブ" : "Centro de Desarrollo Alps Alpine"}`;
+    }
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     const nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);

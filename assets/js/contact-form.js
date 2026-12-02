@@ -18,8 +18,12 @@ document.addEventListener("DOMContentLoaded", () => {
     return;
   }
 
-  const isJapanese = () => document.documentElement.lang === "ja";
-  const messageFor = (english, japanese) => isJapanese() ? japanese : english;
+  const language = () => document.documentElement.lang;
+  const messageFor = (english, japanese, spanish) => {
+    if (language() === "ja") return japanese;
+    if (language() === "es") return spanish;
+    return english;
+  };
 
   const setStatus = (message, state) => {
     status.textContent = message;
@@ -174,10 +178,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (submitButton) {
       submitButton.disabled = true;
-      submitButton.textContent = messageFor("Sending...", "送信中...");
+      submitButton.textContent = messageFor("Sending...", "送信中...", "Enviando...");
     }
 
-    setStatus(messageFor("Submitting your inquiry...", "お問い合わせを送信しています..."), "pending");
+    setStatus(messageFor("Submitting your inquiry...", "お問い合わせを送信しています...", "Enviando su consulta..."), "pending");
 
     try {
       const response = await fetch(form.action, {
@@ -196,7 +200,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       form.reset();
-      setStatus(messageFor("Inquiry sent successfully.", "お問い合わせを送信しました。"), "success");
+      setStatus(messageFor("Inquiry sent successfully.", "お問い合わせを送信しました。", "La consulta se envió correctamente."), "success");
       updateSubmitState();
     } catch (error) {
       const message = normalizeMessage(error.message);
@@ -204,20 +208,22 @@ document.addEventListener("DOMContentLoaded", () => {
       if (message.toLowerCase().includes("activate form")) {
         setStatus(messageFor(
           "The FormSubmit endpoint still needs activation. Confirm the provider email once, then submit again.",
-          "FormSubmitエンドポイントの有効化が必要です。プロバイダーから届くメールで一度確認した後、もう一度送信してください。"
+          "FormSubmitエンドポイントの有効化が必要です。プロバイダーから届くメールで一度確認した後、もう一度送信してください。",
+          "El endpoint de FormSubmit todavía debe activarse. Confirme una vez el correo electrónico del proveedor y vuelva a enviar la consulta."
         ), "error");
       } else if (message) {
         setStatus(message, "error");
       } else {
         setStatus(messageFor(
           "The inquiry could not be sent right now. Please try again in a moment.",
-          "現在お問い合わせを送信できません。しばらくしてからもう一度お試しください。"
+          "現在お問い合わせを送信できません。しばらくしてからもう一度お試しください。",
+          "La consulta no se puede enviar en este momento. Vuelva a intentarlo en unos instantes."
         ), "error");
       }
     } finally {
       if (submitButton) {
         submitButton.disabled = false;
-        submitButton.textContent = messageFor("Send Inquiry", "お問い合わせを送信");
+        submitButton.textContent = messageFor("Send Inquiry", "お問い合わせを送信", "Enviar consulta");
       }
     }
   });

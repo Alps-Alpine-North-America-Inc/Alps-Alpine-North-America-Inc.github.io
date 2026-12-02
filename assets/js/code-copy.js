@@ -33,7 +33,11 @@ async function copyText(text) {
 
 document.addEventListener("DOMContentLoaded", () => {
   const copyButtons = document.querySelectorAll("[data-copy-code]");
-  const isJapanese = () => document.documentElement.lang === "ja";
+  const messageFor = (english, japanese, spanish) => {
+    if (document.documentElement.lang === "ja") return japanese;
+    if (document.documentElement.lang === "es") return spanish;
+    return english;
+  };
 
   copyButtons.forEach((button) => {
     button.addEventListener("click", async () => {
@@ -50,10 +54,10 @@ document.addEventListener("DOMContentLoaded", () => {
       try {
         const copied = await copyText(codeText);
         button.textContent = copied
-          ? (isJapanese() ? "コピーしました" : "Copied")
-          : (isJapanese() ? "コピーに失敗しました" : "Copy Failed");
+          ? messageFor("Copied", "コピーしました", "Copiado")
+          : messageFor("Copy Failed", "コピーに失敗しました", "No se pudo copiar");
       } catch {
-        button.textContent = isJapanese() ? "コピーに失敗しました" : "Copy Failed";
+        button.textContent = messageFor("Copy Failed", "コピーに失敗しました", "No se pudo copiar");
       }
 
       window.setTimeout(() => {

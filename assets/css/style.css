@@ -2470,6 +2470,7 @@ a.guide-link-card:focus-visible {
 
 .product-detail-page__bundle-callout {
   display: grid;
+  scroll-margin-top: 6rem;
   grid-template-columns: minmax(14rem, 0.72fr) minmax(0, 1.28fr);
   gap: 1.5rem;
   align-items: center;
